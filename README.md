@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3b4261,100:7aa2f7&height=210&section=header&text=Adhiraj&fontSize=60&fontColor=c0caf5&animation=twinkling&fontAlignY=38&desc=Builder%20%E2%80%A2%20Local%20LLMs%20%E2%80%A2%20Full-Stack%20%26%20Systems&descSize=17&descAlignY=58&descColor=7dcfff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3b4261,100:7aa2f7&height=210&section=header&text=Adhiraj&fontSize=60&fontColor=c0caf5&animation=twinkling&fontAlignY=38&desc=Local%20LLMs%20%E2%80%A2%20Deterministic%20AI%20%E2%80%A2%20Full-Stack%20Systems&descSize=17&descAlignY=58&descColor=7dcfff" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=640&lines=%3E+shipping+opinionated+software+%26+AI+workflows;%3E+running+open-weights+LLMs+%26+ComfyUI+locally;%3E+CS+undergrad+%C2%B7+vibecoding+from+idea+to+prod" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=7DCFFF&center=true&vCenter=true&width=680&lines=%3E+%22let+the+model+read%2C+let+deterministic+code+decide%22;%3E+running+Qwen4-35B+MoE+locally+via+Basalt+%2B+llama.cpp;%3E+shipping+evidence-grounded+AI+%26+offline-first+systems" alt="Typing SVG" />
 </a>
 
 <br />
@@ -14,43 +14,49 @@
 
 <br />
 
-I'm **Adhiraj** — a CS undergrad from India who likes turning rough ideas into opinionated, shipped software. I spend most of my time tinkering with **local LLMs**, **trust-first products**, and **full-stack apps** across TypeScript, Next.js, Java, and Electron — moving fast with AI-native workflows and learning by building things people can actually use.
+I'm **Adhiraj** — a CS undergrad from India building at the intersection of **local AI inference**, **verifiable/deterministic software**, and **full-stack systems**. I don't like black-box AI guessing verdicts: across my projects, the pattern is consistent — let models extract, transcribe, or generate, while deterministic code, cryptographic evidence, or trusted humans own the final call.
 
 ```yaml
 adhiraj:
-  focus: [local-llms, full-stack-systems, rapid-prototyping]
-  currently: running open-weights models locally & shipping web/desktop tools
-  also_into: behavioral finance, Android internals, and debate/speaking tech
+  philosophy: "AI reads & drafts · deterministic code & evidence decide"
+  local_rig:
+    gpu: "RTX 5050 (8GB Blackwell · sm_120 · CUDA 13)"
+    inference: ["Basalt v0.7.3", "llama.cpp", "Qwen4-35B-A3B (MoE · IQ3_XXS)"]
+    media_gen: "ComfyUI (local image / video / audio workflows)"
+  rabbit_holes: [agent-observability, security-probing, image-provenance, behavioral-finance, android-internals]
 ```
 
 ---
 
-### `// selected builds`
+### `// what i build`
 
-| Project | What it is | Stack |
+| Project | The Idea | Stack |
 | :--- | :--- | :--- |
-| **Stead** | *"Words, kept in trust."* — A sovereign personal continuity vault for letters & voice notes, released only when a trusted circle confirms absence. | `Next.js` · `Prisma` · `Encryption` |
-| [**BriefReady**](https://briefready-sandy-eta.vercel.app) | Turns messy client messages into evidence-grounded scoping briefs (*no verbatim quote → never Confirmed*). Built for **CodeWarriors India '26 (Round 2)**. | `Next.js` · `TypeScript` · `Zod` |
-| **Kaarvo** | Offline-first business management desktop platform for Indian wholesalers with multi-tenant Postgres Row-Level Security. | `Electron` · `Fastify` · `PostgreSQL` |
-| **OffScript** | Real-time AI speaking & debate coach that transcribes, grades delivery, and generates prompts with zero account friction. | `Next.js` · `Groq` · `Gemini` · `Cloudflare` |
-| **TraceIt & AgriYield** | Campus Lost & Found monorepo (`Java 21 + Spring Boot + Supabase`) and an OOP-driven crop yield predictor (`Java + MySQL`). | `Java` · `Spring Boot` · `MySQL` |
+| **Tulā** *(SIH '26 Internals)* | Offline Legal Metrology compliance scanner — *"The AI reads the label, ordinary code decides the law."* Measures printed MRP height in mm and outputs SHA-256 evidence reports. | `Flutter` · `ONNX` · `OpenCV` · `YAML Rules` |
+| [**BriefReady**](https://briefready-sandy-eta.vercel.app) *(CodeWarriors '26 R2)* | Turns messy client DMs into evidence-grounded scoping briefs (*no verbatim quote → never Confirmed*). Zero silent AI assumptions. | `Next.js` · `TypeScript` · `Zod` |
+| **AgentLens** *(Architecture & Spec)* | Mini observability & 3-layer regression testing platform for LLM agents — nested span waterfalls, golden-run replay, and drift detection. | `Python SDK` · `FastAPI` · `React` |
+| **Stead** | *"Words, kept in trust."* Sovereign personal continuity vault for letters & voice notes, released only on trusted-circle consensus. | `Next.js` · `Prisma` · `Encryption` |
+| **Kaarvo** | Offline-first business OS for Indian wholesalers with multi-tenant PostgreSQL Row-Level Security and an isolated Electron IPC contract. | `Electron` · `Fastify` · `PostgreSQL` |
+| **OffScript** | Real-time AI speaking & debate coach that spins topics, transcribes takes, and grades delivery with zero account friction. | `Next.js` · `Groq` · `Gemini` · `Cloudflare` |
+| **TraceIt & AgriYield** | Campus Lost & Found monorepo (`Java 21 + Spring Boot + Supabase`) and an OOP crop-yield engine (`Java + MySQL`). | `Java` · `Spring Boot` · `MySQL` |
 
 ---
 
 <div align="center">
 
-### `// local ai lab & toolkit`
+### `// local ai rig & toolkit`
 
 <br />
 
-![Ollama](https://img.shields.io/badge/Ollama-1a1b26?style=for-the-badge&logo=ollama&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-1a1b26?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![Basalt](https://img.shields.io/badge/Basalt_v0.7-1a1b26?style=for-the-badge&logo=nvidia&logoColor=76B900)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-1a1b26?style=for-the-badge&logo=cplusplus&logoColor=7AA2F7)
+![Qwen4-35B-A3B](https://img.shields.io/badge/Qwen4--35B--A3B_MoE-1a1b26?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
 ![ComfyUI](https://img.shields.io/badge/ComfyUI-1a1b26?style=for-the-badge&logo=lightning&logoColor=7DCFFF)
+![CUDA 13](https://img.shields.io/badge/CUDA_13_Blackwell-1a1b26?style=for-the-badge&logo=nvidia&logoColor=76B900)
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,py,java,electron,postgres,supabase,prisma,tailwind,git,vscode&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,py,java,flutter,fastapi,electron,postgres,supabase,prisma,opencv,git,linux&theme=dark" alt="Tech Stack" />
 
 </div>
 
@@ -58,9 +64,9 @@ adhiraj:
 
 ### `// hackathons & credentials`
 
-- **CodeWarriors India 2026** — Round 2 qualifier with **BriefReady** (*Team MakeNoMistakes*)
-- **Smart India Hackathon (SIH) Internals 2026** — Participant
-- **NPTEL** — *Programming in Java* (`88%`) · *Data Structures & Algorithms using Java* (`73%`)
+- **Smart India Hackathon (SIH) Internals 2026** — Qualified internal round (*Team Vagmi* — **Tulā**, PS 26034)
+- **CodeWarriors India 2026** — Round 2 (*Team MakeNoMistakes* — **BriefReady**)
+- **NPTEL (IIT)** — *Programming in Java* (`88%`) · *Data Structures & Algorithms using Java* (`73%`)
 - **Yale University (Coursera)** — *Financial Markets* by Prof. Robert J. Shiller ([Verify](https://coursera.org/verify/70K76VEDAFD4))
 
 ---
