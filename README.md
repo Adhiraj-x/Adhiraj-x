@@ -42,8 +42,6 @@ B.Tech in Computer Science & Biosciences, Manipal University Jaipur (Expected 20
 ### Currently Tinkering With
 
 - **Local MoE Inference (Basalt / Windows):** Configuring and running quantized 35B Mixture-of-Experts models (`Qwen4-35B-A3B`) locally on an 8GB VRAM RTX 5050 GPU using Basalt and custom PowerShell automation scripts.
-- **Mediway Pharma:** Contributing to the low-capital digital restart and operations (invoicing, inventory, supplier/customer outreach via WhatsApp Business & Vyapar) for a family-run licensed B2B pharmaceutical wholesale distributor in Jabalpur.
-- **Kaarvo (Phase 1 / Early-Stage):** Exploring an AI-first, offline-first business management SaaS for Indian SMEs inspired by regulated inventory workflows (batch/expiry tracking).
 
 ---
 
