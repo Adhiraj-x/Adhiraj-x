@@ -1,33 +1,61 @@
-<div align="center">
+### Adhiraj Thakur
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1200&color=7AA2F7&center=true&vCenter=true&width=540&lines=tinkering+with+local+llms+%26+building+software;basalt+%C2%B7+llama.cpp+%C2%B7+comfyui+%C2%B7+web+systems" alt="Typing SVG" />
-</a>
+CS & Biosciences undergrad building AI-powered web products & experimenting with local LLM inference.
 
-</div>
+B.Tech in Computer Science & Biosciences, Manipal University Jaipur (Expected 2029) · India (Jaipur / Jabalpur)
 
-<br />
+[Offscript](https://tryoffscript.vercel.app) · [BriefReady](https://briefready-sandy-eta.vercel.app) · [X](https://x.com/xOaadi) · [LinkedIn](https://linkedin.com/in/adhiraj-x)
 
-cs undergrad based in india. mostly experimenting with local inference (`basalt`, `llama.cpp`, `comfyui`) and building across typescript, python, and java.
+---
 
-<br />
+### Featured Shipped Work
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://tryoffscript.vercel.app">Offscript</a></strong> · <a href="https://github.com/Adhiraj-x/offscript">repo</a><br />
+      <sub>AI Speaking Practice &amp; Voice Diagnostics Platform</sub>
+      <br /><br />
+      Full-stack speaking coach with real-time microphone-reactive waveforms, dual dark/alabaster themes with smooth View Transitions, 300+ prompt deck, daily streaks, practice history, and BYOK / tiered monetization.
+      <br /><br />
+      <strong>Engineering:</strong> Core scoring engine (PR #2), token-limit retry handling, comparative LLM benchmarking of GPT-OSS 120B vs. GPT-OSS 20B across 30 evaluation fixtures (PR #6), and View Transitions (PR #8).
+      <br /><br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Groq API</code> <code>Gemini API</code> <code>Vercel</code> <code>Cloudflare Workers (@opennextjs/cloudflare)</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://briefready-sandy-eta.vercel.app">BriefReady</a></strong> · <a href="https://github.com/akash-taurus/BriefReady">repo</a><br />
+      <sub>Evidence-Grounded Client Scoping Auditor · Team MakeNoMistakes (CodeWarriors India 2026)</sub>
+      <br /><br />
+      Turns unstructured client messages into verified project briefs with exact-quote grounding and automated <code>To be confirmed</code> gap markers.
+      <br /><br />
+      <strong>Role:</strong> Backend logic, research, QA, documentation, and a full dark/light-mode SaaS UI redesign merged to production.
+      <br /><br />
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Zod</code> <code>Vercel</code>
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=ts,nextjs,py,java,postgres,supabase,git,linux&theme=dark" alt="Stack" />
+<!-- Drop a 5s demo GIF of Offscript or BriefReady here -->
 
-<br /><br />
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adhiraj-x/Adhiraj-x/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adhiraj-x/Adhiraj-x/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Adhiraj-x/Adhiraj-x/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+### Currently Tinkering With
 
-<br /><br />
+- **Local MoE Inference (Basalt / Windows):** Configuring and running quantized 35B Mixture-of-Experts models (`Qwen4-35B-A3B`) locally on an 8GB VRAM RTX 5050 GPU using Basalt and custom PowerShell automation scripts.
+- **Mediway Pharma:** Contributing to the low-capital digital restart and operations (invoicing, inventory, supplier/customer outreach via WhatsApp Business & Vyapar) for a family-run licensed B2B pharmaceutical wholesale distributor in Jabalpur.
+- **Kaarvo (Phase 1 / Early-Stage):** Exploring an AI-first, offline-first business management SaaS for Indian SMEs inspired by regulated inventory workflows (batch/expiry tracking).
 
-[![X](https://img.shields.io/badge/x-1a1b26?style=flat-square&logo=x&logoColor=c0caf5)](https://x.com/xOaadi)
-[![LinkedIn](https://img.shields.io/badge/linkedin-1a1b26?style=flat-square&logo=linkedin&logoColor=7aa2f7)](https://www.linkedin.com/in/adhiraj-x)
-[![Email](https://img.shields.io/badge/email-1a1b26?style=flat-square&logo=gmail&logoColor=7dcfff)](mailto:adhirajthakur.work@gmail.com)
+---
 
-</div>
+### Recognition
+
+- **Smart India Hackathon (SIH) 2026:** Qualified through the Institutional Internal Round.
+- **CodeWarriors India 2026:** Shipped BriefReady live to production with Team MakeNoMistakes.
+
+---
+
+### Stack
+
+- **Building With:** `TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Groq & Gemini APIs` · `Git/GitHub` · `Vercel`
+- **CS Foundations:** `Java` · `OOP` · `Data Structures & Algorithms (DSA)` · `RDBMS & SQL`
+- **Exploring:** `Python` · `Local LLM Inference (Basalt)` · `ComfyUI workflows` · `n8n` · `FFmpeg`
