@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3b4261,100:7aa2f7&height=210&section=header&text=Adhiraj&fontSize=60&fontColor=c0caf5&animation=twinkling&fontAlignY=38&desc=CS%20Student%20%E2%80%A2%20Local%20LLMs%20%26%20Systems&descSize=18&descAlignY=58&descColor=7dcfff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:3b4261,100:7aa2f7&height=210&section=header&text=Adhiraj&fontSize=60&fontColor=c0caf5&animation=twinkling&fontAlignY=38&desc=Builder%20%E2%80%A2%20Local%20LLMs%20%E2%80%A2%20Full-Stack%20%26%20Systems&descSize=17&descAlignY=58&descColor=7dcfff" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=600&lines=%3E+running+local+LLMs+%26+open-weights+models;%3E+vibecoding+systems+%26+AI+workflows;%3E+building+%26+breaking+things+in+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=7DCFFF&center=true&vCenter=true&width=640&lines=%3E+shipping+opinionated+software+%26+AI+workflows;%3E+running+open-weights+LLMs+%26+ComfyUI+locally;%3E+CS+undergrad+%C2%B7+vibecoding+from+idea+to+prod" alt="Typing SVG" />
 </a>
 
 <br />
@@ -14,20 +14,32 @@
 
 <br />
 
-```python
-adhiraj = {
-    "role": "CS Student & Developer",
-    "location": "India",
-    "lab": ["Local LLMs", "Open-Weights Inference", "ComfyUI"],
-    "workflow": "vibecoding + rapid prototyping",
-}
+I'm **Adhiraj** — a CS undergrad from India who likes turning rough ideas into opinionated, shipped software. I spend most of my time tinkering with **local LLMs**, **trust-first products**, and **full-stack apps** across TypeScript, Next.js, Java, and Electron — moving fast with AI-native workflows and learning by building things people can actually use.
+
+```yaml
+adhiraj:
+  focus: [local-llms, full-stack-systems, rapid-prototyping]
+  currently: running open-weights models locally & shipping web/desktop tools
+  also_into: behavioral finance, Android internals, and debate/speaking tech
 ```
 
-<br />
+---
+
+### `// selected builds`
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **Stead** | *"Words, kept in trust."* — A sovereign personal continuity vault for letters & voice notes, released only when a trusted circle confirms absence. | `Next.js` · `Prisma` · `Encryption` |
+| [**BriefReady**](https://briefready-sandy-eta.vercel.app) | Turns messy client messages into evidence-grounded scoping briefs (*no verbatim quote → never Confirmed*). Built for **CodeWarriors India '26 (Round 2)**. | `Next.js` · `TypeScript` · `Zod` |
+| **Kaarvo** | Offline-first business management desktop platform for Indian wholesalers with multi-tenant Postgres Row-Level Security. | `Electron` · `Fastify` · `PostgreSQL` |
+| **OffScript** | Real-time AI speaking & debate coach that transcribes, grades delivery, and generates prompts with zero account friction. | `Next.js` · `Groq` · `Gemini` · `Cloudflare` |
+| **TraceIt & AgriYield** | Campus Lost & Found monorepo (`Java 21 + Spring Boot + Supabase`) and an OOP-driven crop yield predictor (`Java + MySQL`). | `Java` · `Spring Boot` · `MySQL` |
+
+---
 
 <div align="center">
 
-### `// local ai & stack`
+### `// local ai lab & toolkit`
 
 <br />
 
@@ -38,11 +50,20 @@ adhiraj = {
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=py,java,js,ts,pytorch,git,vscode,linux&theme=dark" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,py,java,electron,postgres,supabase,prisma,tailwind,git,vscode&theme=dark" alt="Tech Stack" />
 
 </div>
 
-<br />
+---
+
+### `// hackathons & credentials`
+
+- **CodeWarriors India 2026** — Round 2 qualifier with **BriefReady** (*Team MakeNoMistakes*)
+- **Smart India Hackathon (SIH) Internals 2026** — Participant
+- **NPTEL** — *Programming in Java* (`88%`) · *Data Structures & Algorithms using Java* (`73%`)
+- **Yale University (Coursera)** — *Financial Markets* by Prof. Robert J. Shiller ([Verify](https://coursera.org/verify/70K76VEDAFD4))
+
+---
 
 <div align="center">
 
@@ -65,7 +86,7 @@ adhiraj = {
 
 </div>
 
-<br />
+---
 
 <div align="center">
 
