@@ -1,5 +1,5 @@
 ### Adhiraj Thakur
-AI Systems & Agentic Workflows · MoE Inference Optimization · CS + Biosciences @ MUJ ’29
+AI Systems & Agentic Workflows · MoE Inference Optimization 
 
 Working at the intersection of AI systems, agentic workflows, and inference optimization on constrained consumer hardware.
 
