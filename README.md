@@ -1,28 +1,17 @@
 ### Adhiraj Thakur
+AI Systems & Agentic Workflows · MoE Inference Optimization · CS + Biosciences @ MUJ ’29
 
-CS & Biosciences undergrad building AI-powered web products & experimenting with local LLM inference.
-
-B.Tech in Computer Science & Biosciences, Manipal University Jaipur (Expected 2029) · India (Jaipur / Jabalpur)
-
-[X](https://x.com/xOaadi) · [LinkedIn](https://linkedin.com/in/adhiraj-x)
+Working at the intersection of AI systems, agentic workflows, and inference optimization on constrained consumer hardware.
 
 ---
 
-### Currently Experimenting With
+#### Selected Work
 
-- **Local MoE Inference (Basalt / Windows):** Configuring and running quantized 35B Mixture-of-Experts models (`Qwen4-35B-A3B`) locally on an 8GB VRAM RTX 5050 GPU using Basalt and custom PowerShell automation scripts.
-
----
-
-### Recognition
-
-- **Smart India Hackathon (SIH) 2026:** Qualified through the Institutional Internal Round.
-- **CodeWarriors India 2026:** Shipped BriefReady live to production with Team MakeNoMistakes.
+- **[Offscript](https://tryoffscript.vercel.app)** — Multi-model speech evaluation system focused on LLM orchestration, structured scoring, model benchmarking, and real-time audio feedback.
+- **[BriefReady](https://briefready-sandy-eta.vercel.app)** — Evidence-grounded scoping auditor built with Team MakeNoMistakes (CodeWarriors India 2026) that turns unstructured client messages into verified project briefs with exact-quote grounding and gap markers.
+- **MoE Inference Optimization** — Running and tuning quantized Mixture-of-Experts models on constrained 8GB VRAM hardware using Basalt and the llama.cpp ecosystem.
+- **Generative Media Pipelines** — Repeatable media workflows built with ComfyUI, open-source diffusion models, and custom LoRAs.
 
 ---
 
-### Stack
-
-- **Building With:** `TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Groq & Gemini APIs` · `Git/GitHub` · `Vercel`
-- **CS Foundations:** `Java` · `OOP` · `Data Structures & Algorithms (DSA)` · `RDBMS & SQL`
-- **Exploring:** `Python` · `Local LLM Inference (Basalt)` · `ComfyUI workflows` · `n8n` · `FFmpeg`
+[LinkedIn](https://linkedin.com/in/adhiraj-x) · [X (@xOaadi)](https://x.com/xOaadi)
